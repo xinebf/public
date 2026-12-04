@@ -1,3 +1,4 @@
+DOMAIN,c-hsbc.lytics.io
 DOMAIN,mobile.eum-appdynamics.com
 DOMAIN,tags.tiqcdn.com
 DOMAIN,hsbc.edge.sdk.awswaf.com
@@ -22,7 +23,6 @@ DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,hsbc.com
 DOMAIN-SUFFIX,hsbcnet.com
-DOMAIN-SUFFIX,lytics.io
 DOMAIN-SUFFIX,aswatson.com
 DOMAIN-SUFFIX,aswatson.hk
 DOMAIN-SUFFIX,moneyback.com.hk
