@@ -1,6 +1,7 @@
 DOMAIN,c-hsbc.lytics.io
 DOMAIN,cdnhsbcrhostorage.azureedge.net
 DOMAIN,hsbc.edge.sdk.awswaf.com
+DOMAIN,zabank.com.hk
 DOMAIN-SUFFIX,antbank.hk
 DOMAIN-SUFFIX,aswatson.com
 DOMAIN-SUFFIX,bochk.com
@@ -14,6 +15,5 @@ DOMAIN-SUFFIX,transferwise.com
 DOMAIN-SUFFIX,welab.bank
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,za.group
-DOMAIN-SUFFIX,zabank.com.hk
 DOMAIN-SUFFIX,zainvest.group
 DOMAIN-SUFFIX,zajourney.com
